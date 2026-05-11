@@ -1,0 +1,20 @@
+file: 01-chatgpt-setting.png
+target: /media/livacuk/redbrick/blog/how-check-if-your-ai-tool-protecting-your-data/01-chatgpt-setting.png
+alt: [DRAFT - review me] chatgpt setting
+caption: 
+
+file: 02-claude-setting.png
+target: /media/livacuk/redbrick/blog/how-check-if-your-ai-tool-protecting-your-data/02-claude-setting.png
+alt: [DRAFT - review me] claude setting
+caption: 
+
+file: 03-deepseek-setting.png
+target: /media/livacuk/redbrick/blog/how-check-if-your-ai-tool-protecting-your-data/03-deepseek-setting.png
+alt: [DRAFT - review me] deepseek setting
+caption: 
+
+file: 04-gemini-setting.png
+target: /media/livacuk/redbrick/blog/how-check-if-your-ai-tool-protecting-your-data/04-gemini-setting.png
+alt: [DRAFT - review me] gemini setting
+caption: 
+
